@@ -5,15 +5,42 @@ USMETADATA extension from scratch:
 1. Gather fields (metadata schema)
 Ref: https://project-open-data.cio.gov/schema/ 
 In version-1, I will just have 'Common-Core required fields' which are:
-Field	Label	Definition
-title	Title	Human-readable name of the asset. Should be in plain English and include sufficient detail to facilitate search and discovery.
-description	Description	Human-readable description (e.g., an abstract) with sufficient detail to enable a user to quickly understand whether the asset is of interest.
-keyword	Tags	Tags (or keywords) help users discover your dataset; please include terms that would be used by technical and non-technical users.
-modified	Last Update	Most recent date on which the dataset was changed, updated or modified.
-publisher	Publisher	The publishing entity.
-contactPoint	Contact Name	Contact person’s name for the asset.
-mbox	Contact Email	Contact person’s email address.
-identifier	Unique Identifier	A unique identifier for the dataset or API as maintained within an Agency catalog or database.
-accessLevel	Public Access Level	The degree to which this dataset could be made publicly-available, regardless of whether it has been made available. Choices: public (Data asset is or could be made publicly available to all without restrictions), restricted public (Data asset is available under certain use restrictions), or non-public (Data asset is not available to members of the public)
 
-2. 
+Field	        Label
+title	        Title
+description	Description
+keyword	        Tags
+modified	Last Update
+publisher	Publisher
+contactPoint	Contact Name
+mbox	        Contact Email
+identifier	Unique Identifier
+accessLevel	Public Access Level
+
+
+2. Examples of son are:
+Ref: https://project-open-data.cio.gov/examples/catalog-template.json 
+Basic:
+{
+        "title": "Data Catalog",
+        "description": "Version 1.0", 
+        "keyword": ["catalog"], 
+        "modified": "",
+        "publisher": "",
+        "contactPoint": "",
+        "mbox": "",
+        "identifier": "",
+        "accessLevel": "",
+        "bureauCode": [""],
+        "programCode": [""],
+	"accessURL": "",
+	"format": "application/json"
+    }
+
+Steps:
+1. Add these custom fields
+2. Make them required
+3. write reg-ex to validate
+4. check json output. 
+
+Last- sean's version is similar. Compare it. 
